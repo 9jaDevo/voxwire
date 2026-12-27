@@ -10,6 +10,7 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 - Dashboard: opening a call now shows an error if loading fails, and no longer shows another call's data.
 
 ### Added
+- Python client `get_transcript(session_id)` and CLI `voxwire transcript <session_id>` fetch a call's transcript (`GET /api/session/{id}/transcript`), with the same `--url`/`--api-key` options (and `VOXWIRE_URL`/`VOXWIRE_API_KEY` defaults) as the other client commands.
 - Dashboard: the Channel filter has a Room option, so you can show only the calls of AI agents in rooms.
 - The Python CLI reads `VOXWIRE_URL` and `VOXWIRE_API_KEY` as defaults for client commands; explicit flags take precedence.
 - JS SDK: `room.droppedTracks` counts remote tracks that arrived on a mid no server offer named, and each one logs a `voxwire:` console warning. Before, they were dropped silently.
