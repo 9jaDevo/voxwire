@@ -4,6 +4,9 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 
 ## [Unreleased]
 
+### Changed
+- A Python test now checks the configuration documentation table against setting defaults.
+
 ### Fixed
 - CLI client commands now print the `VoxwireError` message to stderr and exit with status 1 instead of showing a Python traceback; stdout stays empty on failure.
 - Outbound calls: a network error or timeout reaching Twilio now returns 502 and finishes the session as `dial_failed`, instead of a generic 500 that left the session `waiting` until it expired.
