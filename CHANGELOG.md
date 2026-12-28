@@ -16,6 +16,7 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 - Outbound calls: an answer from Twilio that is not JSON, such as an HTML error page from a proxy, now returns 502 and finishes the session as `dial_failed`, instead of a generic 500 that left the session `waiting` until it expired. The HTTP status is logged and the body is not returned to the caller.
 - `GET /api/sessions` and `GET /api/usage` now reject `limit` and `days` below 1 with HTTP 422 instead of passing negative values to SQLite, where a negative `LIMIT` means no limit. Existing upper caps are unchanged.
 - Dashboard: opening a call now shows an error if loading fails, and no longer shows another call's data.
+- The dashboard releases recording URLs when you open another call.
 
 ### Added
 - Python client `get_transcript(session_id)` and CLI `voxwire transcript <session_id>` fetch a call's transcript (`GET /api/session/{id}/transcript`), with the same `--url`/`--api-key` options (and `VOXWIRE_URL`/`VOXWIRE_API_KEY` defaults) as the other client commands.
