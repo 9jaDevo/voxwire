@@ -12,6 +12,7 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 - Python package: `verify_signature(body, header, secret)` checks an incoming `X-Voxwire-Signature` header.
 - The Python CLI can end a live call with `voxwire end <session_id>`.
 - Dashboard: show each speaker's `identity` label in room transcripts when present (falling back to `AI` / `Caller`).
+- Dashboard: show the time of each transcript line as `m:ss` before the speaker, when the transcript has a `t` value.
 - JSON logs now include a formatted traceback for exceptions, with call tokens redacted.
 - The Python client has `call(to, system_prompt=None, **options)`, which starts an outbound phone call through `POST /api/call`.
 
