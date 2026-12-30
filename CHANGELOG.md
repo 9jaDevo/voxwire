@@ -14,6 +14,7 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 - Dashboard: show each speaker's `identity` label in room transcripts when present (falling back to `AI` / `Caller`).
 - Dashboard: show the time of each transcript line as `m:ss` before the speaker, when the transcript has a `t` value.
 - JSON logs now include a formatted traceback for exceptions, with call tokens redacted.
+- Dashboard: calls can be opened with Space as well as Enter, and each session cell now holds a real button so screen readers announce that the row can be opened.
 - The Python client has `call(to, system_prompt=None, **options)`, which starts an outbound phone call through `POST /api/call`.
 
 ### Changed
