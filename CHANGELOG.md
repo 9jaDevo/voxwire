@@ -9,6 +9,7 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 - REST API: 429 responses from the session rate limit send a `Retry-After` header with the seconds to wait.
 - Dashboard: add a `Waiting` option to the Status filter so sessions created but not yet joined can be filtered directly.
 - Python CLI: `calls` and `usage` accept repeatable `--metadata KEY=VALUE` filters.
+- Python package: `verify_signature(body, header, secret)` checks an incoming `X-Voxwire-Signature` header.
 - The Python CLI can end a live call with `voxwire end <session_id>`.
 - Dashboard: show each speaker's `identity` label in room transcripts when present (falling back to `AI` / `Caller`).
 - JSON logs now include a formatted traceback for exceptions, with call tokens redacted.
