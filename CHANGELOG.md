@@ -8,6 +8,7 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 - The Python client has `get_recording(session_id, side)`, and the CLI has `voxwire recording <session_id> --side user|ai --output call.wav`, to download a call's recording as a WAV file. If the file can't be written, the command prints an error and exits with status 1.
 - Dashboard: add a `Waiting` option to the Status filter so sessions created but not yet joined can be filtered directly.
 - Python CLI: `calls` and `usage` accept repeatable `--metadata KEY=VALUE` filters.
+- The Python CLI can end a live call with `voxwire end <session_id>`.
 - Dashboard: show each speaker's `identity` label in room transcripts when present (falling back to `AI` / `Caller`).
 - JSON logs now include a formatted traceback for exceptions, with call tokens redacted.
 - The Python client has `call(to, system_prompt=None, **options)`, which starts an outbound phone call through `POST /api/call`.
