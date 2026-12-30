@@ -14,6 +14,7 @@ s = vx.create_session("You are helpful.", provider="openai", voice="alloy", meta
 s = vx.create_session("You are helpful.", provider="gemini", provider_api_key=user_gemini_key)
 s["signaling_url"], s["ice_servers"], s["token"]
 vx.get_session(s["session_id"])     # status, duration…
+vx.call("+15551234567", "Remind the patient about tomorrow 10:00.")  # outbound phone call; same options as create_session
 vx.get_transcript(s["session_id"])  # {"session_id", "status", "transcript": [{role, text, t}]}
 vx.get_recording(s["session_id"], "user")  # a WAV file as bytes; side is "user" or "ai"; needs record=True
 vx.end_session(s["session_id"])     # hang up
