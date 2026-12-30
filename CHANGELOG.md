@@ -19,6 +19,7 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 ### Changed
 - JS SDK: a `track` listener added to a `Call` after `connect()` now gets the remote stream that already arrived, once, in a microtask.
 - The REST API reference now documents the defaults and bounds for `limit` on `/api/sessions` and `days` on `/api/usage`.
+- The JS SDK README now documents rooms (`joinRoom`) with an example, the `transcript` and `recording` events, the `token` option, the `silence` end reason, and the current bundle size.
 
 ### Removed
 - The unused ElevenLabs TTS stub, its two settings, and the unused float PCM conversion helpers. Old `.env` files with these settings still load.
