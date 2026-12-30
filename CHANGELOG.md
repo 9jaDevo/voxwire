@@ -9,6 +9,9 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 - Python CLI: `calls` and `usage` accept repeatable `--metadata KEY=VALUE` filters.
 - The Python client has `call(to, system_prompt=None, **options)`, which starts an outbound phone call through `POST /api/call`.
 
+### Removed
+- The unused ElevenLabs TTS stub, its two settings, and the unused float PCM conversion helpers. Old `.env` files with these settings still load.
+
 ## [0.7.0] - 2026-12-28
 
 ### Changed
