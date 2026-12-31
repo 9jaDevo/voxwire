@@ -4,6 +4,9 @@ All notable changes are recorded here. The format follows [Keep a Changelog](htt
 
 ## [Unreleased]
 
+### Added
+- The Python CLI can list active rooms with `voxwire rooms`, including repeatable `--metadata KEY=VALUE` filters.
+
 ### Security
 - The `voice-agents` example served any file it could read, such as `.env`, to anyone who could reach its port. It now serves only the SDK folder. The server and the published packages were not affected. If you ran the example on a shared network, replace the keys on that machine.
 
