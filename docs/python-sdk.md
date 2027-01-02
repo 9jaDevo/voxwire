@@ -56,6 +56,6 @@ voxwire end <session_id> --api-key …   # end a live call and print the JSON re
 voxwire recording <session_id> --side user --output call.wav --api-key …   # side: user or ai
 ```
 
-Use repeatable `--metadata KEY=VALUE` options with `calls` and `usage` to filter by multiple metadata fields. Values may contain `=`.
+Use repeatable `--metadata KEY=VALUE` options with `calls`, `rooms` and `usage` to filter by multiple metadata fields. Values may contain `=`.
 
 The client commands (`health`, `session`, `calls`, `rooms`, `usage`, `transcript`, `end`, and `recording`) use `VOXWIRE_URL` and `VOXWIRE_API_KEY` as defaults. Explicit `--url` and `--api-key` flags take precedence. If `VOXWIRE_URL` is unset or empty, the URL defaults to `http://localhost:8000`. `VOXWIRE_API_KEY` is the client key, distinct from the server's `VOXWIRE_API_KEYS`.
